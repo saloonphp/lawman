@@ -46,7 +46,7 @@
         "laravel/pint": "^1.29",
         "pestphp/pest-plugin-type-coverage": "^4.0 || ^5.0",
         "phpstan/phpstan": "^2.2",
-        "rector/rector": "^2.5",
+        "rector/rector": "^2.9",
         "saloonphp/cache-plugin": "^3.1",
         "saloonphp/pagination-plugin": "^2.0",
         "saloonphp/rate-limit-plugin": "^2.5",
